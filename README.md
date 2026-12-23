@@ -21,18 +21,18 @@ An old ad is not always a dead one: a company can keep one ad open and hire from
 
 Middle of the published yearly range, US dollar ads only:
 
-| Role in the title | Ads | With USD pay | Median |
+| Group | Ads | With USD pay | Median |
 |---|---|---|---|
-| Software engineer | 5,083 | 2,047 | $222,000 |
+| Software (engineer, developer, full stack, front end, back end) | 5,083 | 2,047 | $222,000 |
 | Account executive | 2,642 | 723 | $230,660 |
 | Product manager | 1,441 | 509 | $207,500 |
-| Sales development rep | 735 | 209 | $85,000 |
-| Forward deployed engineer | 657 | 293 | $209,500 |
-| Recruiter | 623 | 231 | $170,000 |
+| Sales or business development rep | 735 | 209 | $85,000 |
+| Forward deployed (engineers and other roles) | 657 | 293 | $209,500 |
+| Recruiter or talent acquisition | 623 | 231 | $170,000 |
 | Customer success | 589 | 207 | $154,500 |
-| Data engineer | 352 | 122 | $202,491 |
+| Data or analytics engineer | 352 | 122 | $202,491 |
 
-These are not average salaries for each job. They only cover the companies in this sample that publish pay, and sales ranges may include commission.
+Each group counts every ad whose title contains one of those words, at any level. These are not average salaries for each job. They only cover the companies in this sample that publish pay, and sales ranges may include commission.
 
 ## Try it with your own companies
 
